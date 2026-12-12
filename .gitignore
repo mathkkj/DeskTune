@@ -1,2 +1,2 @@
-/musicas/*
-!/musicas/musica_teste.mp3
+musicas/*
+!musicas/.gitkeep
