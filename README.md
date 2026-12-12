@@ -1,6 +1,6 @@
 # DeskTune
 
-Música ambiente para Fedora KDE Plasma. O DeskTune usa um player mpv próprio em segundo plano, toca os arquivos de `musicas/`, acompanha a janela ativa e aplica fading apenas à reprodução do projeto. O Strawberry e qualquer outro mpv continuam com suas configurações normais.
+Música ambiente para Fedora KDE Plasma. O DeskTune usa um player mpv próprio em segundo plano, toca os arquivos de `musicas/`, acompanha a janela ativa e aplica fading apenas à reprodução do projeto.
 
 ## Arquivos do projeto
 
