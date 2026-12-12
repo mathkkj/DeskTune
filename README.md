@@ -4,7 +4,7 @@ Música ambiente para Fedora KDE Plasma. O DeskTune usa um player mpv próprio e
 
 ## Arquivos do projeto
 
-- `musicas/`: arquivos pessoais. O Git ignora o conteúdo dessa pasta, exceto `musica_teste.mp3`.
+- `musicas/`: arquivos pessoais. O Git ignora o conteúdo dessa pasta, exceto `musica.mp3`.
 - `scripts/desktune-player.py`: controla o mpv por IPC e aplica o fading apenas ao DeskTune.
 - `kwin/desktopmusic/`: integração do KWin, que controla o player próprio do DeskTune por MPRIS.
 - `scripts/start-player.sh`: inicia o controlador Python e o mpv em segundo plano.
@@ -19,17 +19,29 @@ Em uma sessão do Fedora KDE Plasma, no terminal aberto nesta pasta, execute:
 bash scripts/install.sh
 ```
 
-Se `mpv`, `mpv-mpris` ou alguma ferramenta do KDE/D-Bus estiver faltando, o instalador instala os pacotes necessários pelo DNF e pode pedir sua senha de administrador. Depois, ele instala/atualiza o script do KWin, ativa a integração e cria a entrada de início automático. O DeskTune começa a tocar na próxima entrada na sessão do KDE.
+Se `mpv`, `mpv-mpris` ou alguma ferramenta do KDE/D-Bus estiver faltando, o instalador instala os pacotes necessários pelo DNF e pode pedir sua senha de administrador. Depois, ele instala ou atualiza o script do KWin, ativa a integração e cria a entrada de início automático.
 
-O player do projeto é iniciado sem janela, com uma lista das músicas locais e em repetição. O controlador Python conversa com essa instância por um socket IPC exclusivo; o mpv é iniciado sem carregar as configurações do usuário. Ele reduz o volume antes do fim de cada faixa, faz fade-in na faixa seguinte e suaviza pausa/retomada conforme a regra de foco do KWin.
+Após a instalação, o player será iniciado automaticamente na próxima sessão do KDE.
 
-O atalho padrão `Ctrl+Alt+M` mantém a lógica já existente: na área de trabalho, silencia; sobre um aplicativo, libera a música. Você pode alterá-lo em **Configurações do Sistema → Teclado → Atalhos → KWin**, na ação **DeskTune: alternar automação**.
+## Iniciar manualmente
 
-Se preferir iniciar o player imediatamente, execute:
+Se quiser começar a reproduzir música imediatamente, sem precisar encerrar a sessão do KDE, execute:
 
 ```bash
 bash scripts/start-player.sh
 ```
+
+O player será iniciado em segundo plano, sem abrir uma janela.
+
+O DeskTune utiliza uma instância própria do mpv, iniciada sem carregar as configurações do usuário. O controlador Python conversa com essa instância por um socket IPC exclusivo e gerencia a reprodução das músicas encontradas em `musicas/`.
+
+O controlador reduz o volume antes do fim de cada faixa, faz fade-in na faixa seguinte e suaviza as transições de pausa e retomada conforme a regra de foco do KWin.
+
+## Atalhos
+
+O atalho padrão `Ctrl+Alt+M` mantém a lógica já existente: na área de trabalho, silencia; sobre um aplicativo, libera a música.
+
+Você pode alterá-lo em **Configurações do Sistema → Teclado → Atalhos → KWin**, na ação **DeskTune: alternar automação**.
 
 ## Remover
 
