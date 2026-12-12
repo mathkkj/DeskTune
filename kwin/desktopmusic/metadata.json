@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Name": "Música na área de trabalho",
+    "Description": "Toca o Strawberry na área de trabalho e pausa ao usar aplicativos",
+    "Icon": "media-playback-start",
+    "Id": "desktopmusic",
+    "Version": "1.0.0",
+    "License": "MIT"
+  },
+  "KPackageStructure": "KWin/Script",
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}
