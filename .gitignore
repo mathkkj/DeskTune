@@ -1,2 +1,5 @@
+# ignora tudo dentro de musicas
 musicas/*
-!musicas/.gitkeep
+
+# permite apenas este arquivo
+!musicas/birdbrain.mp3
