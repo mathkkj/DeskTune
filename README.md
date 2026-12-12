@@ -41,7 +41,7 @@ O controlador reduz o volume antes do fim de cada faixa, faz fade-in na faixa se
 
 O atalho padrão `Ctrl+Alt+M` mantém a lógica já existente: na área de trabalho, silencia; sobre um aplicativo, libera a música.
 
-Você pode alterá-lo em **Configurações do Sistema → Teclado → Atalhos → KWin**, na ação **DeskTune: alternar automação**.
+Você pode alterá-lo em **Configurações do Sistema → Teclado → Atalhos → Gerenciamento de Janelas**, na ação **DeskTune: alternar automação**.
 
 ## Remover
 
