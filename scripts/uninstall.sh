@@ -21,5 +21,6 @@ if [[ -n "$qdbus_command" ]] && "$qdbus_command" org.kde.KWin /KWin >/dev/null 2
     "$qdbus_command" org.kde.KWin /KWin reconfigure
 fi
 kpackagetool6 --type=KWin/Script --remove desktopmusic
+rm -f "${XDG_CONFIG_HOME:-$HOME/.config}/autostart/desktune-player.desktop"
 
-printf 'Integração removida.\n'
+printf 'DeskTune removido. Os pacotes mpv e mpv-mpris ficam instalados no sistema.\n'
